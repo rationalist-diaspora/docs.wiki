@@ -1,19 +1,19 @@
 **Intro [_Placeholder_]**
 
 **Dev**  
-* TODO
+* [[TODO]]
 
 **Back**
-  * SleekXMPP
-  * Matrix
+  * [[SleekXMPP]]
+  * [[Matrix]]
 
 **Mid**
-* Protocols
-* Clients
-* Libs
-* Bridges
+* [[Protocols]]
+* [[Clients]]
+* [[Libs]]
+* [[Bridges]]
 
 **Front**
-  * Bots
-  * Web UI
-  * Admin Panel
+  * [[Bots]]
+  * [[Web UI]]
+  * [[Admin Panel]]
