@@ -5,6 +5,7 @@
 
 **Back**
   * [[SleekXMPP]]
+  * [[slixmpp]]
   * [[Matrix]]
 
 **Mid**
